@@ -17,5 +17,5 @@ design:
 4\. Michael Trapasso Climate Impacts Award, by *Department of Geography at the University at Buffalo - SUNY*, 2024\
 3\. Hugh W. Calkins Applied GIS Award, by *Department of Geography at the University at Buffalo - SUNY*, 2024\
 2\. Student Fellow, by *2023 NSF I-GUIDE Summer School Program*, 2023\
-1\. Hugh W. Calkins Applied GIS Award, by *Department of Geography at the University at Buffalo - SUNY*, 2023\
+1\. Hugh W. Calkins Applied GIS Award, by *Department of Geography at the University at Buffalo - SUNY*, 2023
 
